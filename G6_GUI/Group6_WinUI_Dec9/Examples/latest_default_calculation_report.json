@@ -1,0 +1,413 @@
+{
+  "summary": {
+    "substrate_count": 2,
+    "multi_tip_sets": 6,
+    "multi_tips": 48,
+    "single_tips": 9,
+    "total_tips": 57,
+    "minimum_multi_racks": 1,
+    "minimum_single_racks": 1,
+    "configured_multi_racks": 3,
+    "configured_single_racks": 1,
+    "plate_count": 4,
+    "reservoir_count": 2,
+    "stock_residual_ul": 0.0,
+    "stock_rows": [
+      {
+        "key": "SUBSTRATE_1",
+        "name": "EG",
+        "slot": "7",
+        "well": "A1",
+        "required_ul": 5780.0,
+        "loading_ul": 5780.0
+      },
+      {
+        "key": "SUBSTRATE_2",
+        "name": "TPA",
+        "slot": "7",
+        "well": "A2",
+        "required_ul": 2600.0,
+        "loading_ul": 2600.0
+      },
+      {
+        "key": "BUFFER",
+        "name": "Buffer",
+        "slot": "7",
+        "well": "A4",
+        "required_ul": 3980.0,
+        "loading_ul": 3980.0
+      }
+    ],
+    "deck": [
+      {
+        "slot": "4",
+        "role": "Source plate"
+      },
+      {
+        "slot": "5",
+        "role": "Destination plate 1"
+      },
+      {
+        "slot": "6",
+        "role": "Destination plate 2"
+      },
+      {
+        "slot": "7",
+        "role": "Stock reservoir"
+      },
+      {
+        "slot": "10",
+        "role": "Combined reservoir"
+      },
+      {
+        "slot": "9",
+        "role": "Normalization plate"
+      },
+      {
+        "slot": "1",
+        "role": "Multichannel tip rack 1"
+      },
+      {
+        "slot": "2",
+        "role": "Multichannel tip rack 2"
+      },
+      {
+        "slot": "3",
+        "role": "Multichannel tip rack 3"
+      },
+      {
+        "slot": "8",
+        "role": "Single-channel tip rack"
+      }
+    ]
+  },
+  "errors": [
+    "Parent 1: needs 120.00 \u00b5L culture; 100.00 \u00b5L available.",
+    "Parent 2: needs 120.00 \u00b5L culture; 100.00 \u00b5L available.",
+    "Parent 3: needs 120.00 \u00b5L culture; 100.00 \u00b5L available."
+  ],
+  "stage_errors": [
+    [
+      "Parent 1: needs 120.00 \u00b5L culture; 100.00 \u00b5L available.",
+      "Parent 2: needs 120.00 \u00b5L culture; 100.00 \u00b5L available.",
+      "Parent 3: needs 120.00 \u00b5L culture; 100.00 \u00b5L available."
+    ],
+    [],
+    []
+  ],
+  "warnings": [
+    "Parent 1: individual source aliquots 15.00 \u00b5L are below nominal P300 range (multi-dispense accuracy unverified).",
+    "Parent 2: individual source aliquots 15.00 \u00b5L are below nominal P300 range (multi-dispense accuracy unverified).",
+    "Parent 3: individual source aliquots 15.00 \u00b5L are below nominal P300 range (multi-dispense accuracy unverified).",
+    "Source-volume checks assume the shared entered source-well volume is accessible; verify aspiration and dead volume experimentally.",
+    "All protocol code outside GUI_CONFIG is unchanged. Shared tips across stocks, conditions and reservoir mixing may cause carryover; nominal fluorescence assumes none.",
+    "Pooling leaves very little liquid in normalization wells before aspiration for small allocations. Check recovery and geometry on the robot.",
+    "Combined-reservoir residual is a planning check only; source code does not add residual volume. Stock loading allowance is not transferred.",
+    "Normalization is in a 96-well plate, one column per parent. NORMALIZATION_WELLS is an unused legacy reservoir key.",
+    "No OT-2 simulation or physical validation has been performed. The original final pause message is preserved; a new export is required for changed settings."
+  ],
+  "mixes": {
+    "increment_1_concentrations": {
+      "well_count": 26,
+      "batch_ul": 4160.0,
+      "per_well": {
+        "SUBSTRATE_1": 45.0,
+        "SUBSTRATE_2": 20.0,
+        "SUBSTRATE_3": 0.0,
+        "BUFFER": 15.0
+      },
+      "amounts": {
+        "SUBSTRATE_1": 2340.0,
+        "SUBSTRATE_2": 1040.0,
+        "SUBSTRATE_3": 0.0,
+        "BUFFER": 780.0
+      },
+      "targets": {
+        "SUBSTRATE_1": 0.45,
+        "SUBSTRATE_2": 0.2,
+        "SUBSTRATE_3": 0.0
+      },
+      "per_channel_stroke_ul": {
+        "SUBSTRATE_1": 292.5,
+        "SUBSTRATE_2": 130.0,
+        "SUBSTRATE_3": 0,
+        "BUFFER": 97.5
+      },
+      "transfer_counts": {
+        "SUBSTRATE_1": 1,
+        "SUBSTRATE_2": 1,
+        "SUBSTRATE_3": 0,
+        "BUFFER": 1
+      }
+    },
+    "increment_2_concentrations": {
+      "well_count": 26,
+      "batch_ul": 4160.0,
+      "per_well": {
+        "SUBSTRATE_1": 35.0,
+        "SUBSTRATE_2": 30.0,
+        "SUBSTRATE_3": 0.0,
+        "BUFFER": 15.0
+      },
+      "amounts": {
+        "SUBSTRATE_1": 1820.0,
+        "SUBSTRATE_2": 1560.0,
+        "SUBSTRATE_3": 0.0,
+        "BUFFER": 780.0
+      },
+      "targets": {
+        "SUBSTRATE_1": 0.35,
+        "SUBSTRATE_2": 0.3,
+        "SUBSTRATE_3": 0.0
+      },
+      "per_channel_stroke_ul": {
+        "SUBSTRATE_1": 227.5,
+        "SUBSTRATE_2": 195.0,
+        "SUBSTRATE_3": 0,
+        "BUFFER": 97.5
+      },
+      "transfer_counts": {
+        "SUBSTRATE_1": 1,
+        "SUBSTRATE_2": 1,
+        "SUBSTRATE_3": 0,
+        "BUFFER": 1
+      }
+    },
+    "SUBSTRATE_1_ONLY_concentrations": {
+      "well_count": 12,
+      "batch_ul": 2880.0,
+      "per_well": {
+        "SUBSTRATE_1": 45.0,
+        "SUBSTRATE_2": 0.0,
+        "SUBSTRATE_3": 0.0,
+        "BUFFER": 35.0
+      },
+      "amounts": {
+        "SUBSTRATE_1": 1620.0,
+        "SUBSTRATE_2": 0.0,
+        "SUBSTRATE_3": 0.0,
+        "BUFFER": 1260.0
+      },
+      "targets": {
+        "SUBSTRATE_1": 0.45,
+        "SUBSTRATE_2": 0.0,
+        "SUBSTRATE_3": 0.0
+      },
+      "per_channel_stroke_ul": {
+        "SUBSTRATE_1": 202.5,
+        "SUBSTRATE_2": 0,
+        "SUBSTRATE_3": 0,
+        "BUFFER": 157.5
+      },
+      "transfer_counts": {
+        "SUBSTRATE_1": 1,
+        "SUBSTRATE_2": 0,
+        "SUBSTRATE_3": 0,
+        "BUFFER": 1
+      }
+    }
+  },
+  "normalization": [
+    {
+      "parent": 1,
+      "source_well": "A1",
+      "normalization_well": "A1:H1",
+      "columns": [
+        1
+      ],
+      "count": 20,
+      "theoretical_ul": 100.0,
+      "batch_ul": 480.0,
+      "parent_ul": 120.0,
+      "buffer_ul": 360.0,
+      "recoverable_ul": 100.0,
+      "normalized_od": 0.25,
+      "per_normalization_well_ul": 60.0,
+      "remaining_per_well_ul": 20.0,
+      "pooled_ul": 160.0,
+      "possible_columns": 0,
+      "theoretical_by_increment": {
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      }
+    },
+    {
+      "parent": 2,
+      "source_well": "A2",
+      "normalization_well": "A2:H2",
+      "columns": [
+        2
+      ],
+      "count": 20,
+      "theoretical_ul": 100.0,
+      "batch_ul": 480.0,
+      "parent_ul": 120.0,
+      "buffer_ul": 360.0,
+      "recoverable_ul": 100.0,
+      "normalized_od": 0.25,
+      "per_normalization_well_ul": 60.0,
+      "remaining_per_well_ul": 20.0,
+      "pooled_ul": 160.0,
+      "possible_columns": 0,
+      "theoretical_by_increment": {
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      }
+    },
+    {
+      "parent": 3,
+      "source_well": "A3",
+      "normalization_well": "A3:H3",
+      "columns": [
+        3
+      ],
+      "count": 20,
+      "theoretical_ul": 100.0,
+      "batch_ul": 480.0,
+      "parent_ul": 120.0,
+      "buffer_ul": 360.0,
+      "recoverable_ul": 100.0,
+      "normalized_od": 0.25,
+      "per_normalization_well_ul": 60.0,
+      "remaining_per_well_ul": 20.0,
+      "pooled_ul": 160.0,
+      "possible_columns": 0,
+      "theoretical_by_increment": {
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      }
+    }
+  ],
+  "stock_totals": {
+    "SUBSTRATE_1": 5780.0,
+    "SUBSTRATE_2": 2600.0,
+    "SUBSTRATE_3": 0.0,
+    "BUFFER": 3980.0
+  },
+  "stock_loading": {
+    "SUBSTRATE_1": 5780.0,
+    "SUBSTRATE_2": 2600.0,
+    "SUBSTRATE_3": 0,
+    "BUFFER": 3980.0
+  },
+  "plate": {
+    "A1": "P1",
+    "B1": "P1",
+    "C1": "P1",
+    "D1": "P1",
+    "E1": "P1",
+    "F1": "P1",
+    "G1": "P1",
+    "H1": "P1",
+    "A2": "P2",
+    "B2": "P2",
+    "C2": "P2",
+    "D2": "P2",
+    "E2": "P2",
+    "F2": "P2",
+    "G2": "P2",
+    "H2": "P2",
+    "A3": "P3",
+    "B3": "P3",
+    "C3": "P3",
+    "D3": "P3",
+    "E3": "P3",
+    "F3": "P3",
+    "G3": "P3",
+    "H3": "P3",
+    "A4": "Negative",
+    "B4": "Negative",
+    "C4": "Positive P1",
+    "D4": "Positive P1",
+    "E4": "Positive P2",
+    "F4": "Positive P2",
+    "G4": "Positive P3",
+    "H4": "Positive P3",
+    "A5": "Unused",
+    "B5": "Unused",
+    "C5": "Unused",
+    "D5": "Unused",
+    "E5": "Unused",
+    "F5": "Unused",
+    "G5": "Unused",
+    "H5": "Unused",
+    "A6": "Unused",
+    "B6": "Unused",
+    "C6": "Unused",
+    "D6": "Unused",
+    "E6": "Unused",
+    "F6": "Unused",
+    "G6": "Unused",
+    "H6": "Unused",
+    "A7": "Unused",
+    "B7": "Unused",
+    "C7": "Unused",
+    "D7": "Unused",
+    "E7": "Unused",
+    "F7": "Unused",
+    "G7": "Unused",
+    "H7": "Unused",
+    "A8": "Unused",
+    "B8": "Unused",
+    "C8": "Unused",
+    "D8": "Unused",
+    "E8": "Unused",
+    "F8": "Unused",
+    "G8": "Unused",
+    "H8": "Unused",
+    "A9": "Unused",
+    "B9": "Unused",
+    "C9": "Unused",
+    "D9": "Unused",
+    "E9": "Unused",
+    "F9": "Unused",
+    "G9": "Unused",
+    "H9": "Unused",
+    "A10": "Unused",
+    "B10": "Unused",
+    "C10": "Unused",
+    "D10": "Unused",
+    "E10": "Unused",
+    "F10": "Unused",
+    "G10": "Unused",
+    "H10": "Unused",
+    "A11": "Unused",
+    "B11": "Unused",
+    "C11": "Unused",
+    "D11": "Unused",
+    "E11": "Unused",
+    "F11": "Unused",
+    "G11": "Unused",
+    "H11": "Unused",
+    "A12": "Unused",
+    "B12": "Unused",
+    "C12": "Unused",
+    "D12": "Unused",
+    "E12": "Unused",
+    "F12": "Unused",
+    "G12": "Unused",
+    "H12": "Unused"
+  },
+  "columns": 3,
+  "control_columns": 1,
+  "occupied": 32,
+  "max_equal_columns": 3,
+  "available_columns": 11,
+  "normalized_od": 0.25,
+  "multi_tip_sets": 6,
+  "multi_tip_capacity": 36,
+  "multi_tip_racks": 3,
+  "single_tips": 9,
+  "actual_media_ul": 80.0,
+  "actual_cell_ul": 20.0,
+  "actual_final_ul": 100.0
+}
