@@ -1,0 +1,82 @@
+{
+  "substrate_count": 2,
+  "multi_tip_sets": 6,
+  "multi_tips": 48,
+  "single_tips": 9,
+  "total_tips": 57,
+  "minimum_multi_racks": 1,
+  "minimum_single_racks": 1,
+  "configured_multi_racks": 3,
+  "configured_single_racks": 1,
+  "plate_count": 4,
+  "reservoir_count": 2,
+  "stock_residual_ul": 0.0,
+  "stock_rows": [
+    {
+      "key": "SUBSTRATE_1",
+      "name": "EG",
+      "slot": "7",
+      "well": "A1",
+      "required_ul": 5780.0,
+      "loading_ul": 5780.0
+    },
+    {
+      "key": "SUBSTRATE_2",
+      "name": "TPA",
+      "slot": "7",
+      "well": "A2",
+      "required_ul": 2600.0,
+      "loading_ul": 2600.0
+    },
+    {
+      "key": "BUFFER",
+      "name": "Buffer",
+      "slot": "7",
+      "well": "A4",
+      "required_ul": 4250.0,
+      "loading_ul": 4250.0
+    }
+  ],
+  "deck": [
+    {
+      "slot": "4",
+      "role": "Source plate"
+    },
+    {
+      "slot": "5",
+      "role": "Destination plate 1"
+    },
+    {
+      "slot": "6",
+      "role": "Destination plate 2"
+    },
+    {
+      "slot": "7",
+      "role": "Stock reservoir"
+    },
+    {
+      "slot": "10",
+      "role": "Combined reservoir"
+    },
+    {
+      "slot": "9",
+      "role": "Normalization plate"
+    },
+    {
+      "slot": "1",
+      "role": "Multichannel tip rack 1"
+    },
+    {
+      "slot": "2",
+      "role": "Multichannel tip rack 2"
+    },
+    {
+      "slot": "3",
+      "role": "Multichannel tip rack 3"
+    },
+    {
+      "slot": "8",
+      "role": "Single-channel tip rack"
+    }
+  ]
+}
